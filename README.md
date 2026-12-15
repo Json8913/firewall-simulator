@@ -1,5 +1,7 @@
 # Firewall Simulator
 
+[![Tests](https://github.com/Json8913/firewall-simulator/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/firewall-simulator/actions/workflows/checks.yml)
+
 This Python simulator checks sample traffic against an ordered list of firewall rules. The first matching rule wins, and unmatched traffic is denied.
 
 ## Run it
